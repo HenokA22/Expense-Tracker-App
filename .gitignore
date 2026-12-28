@@ -22,3 +22,18 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Ignore macOS finder changes created when using finder (Desktop Services Store)
+.DS_Store
+
+# Ignore VScode changes
+.vscode/
+
+# Ensure that API keys and secrets doesn't get leaked
+.env
+
+# Ignore resource changes
+resources/
+
+# Ignore Maven build output
+target/
