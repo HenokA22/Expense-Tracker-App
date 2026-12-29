@@ -638,7 +638,7 @@ public class ExpenseTracker {
         for (BigDecimal balance : balances) {
             row.add((balance.signum() < 0 ? "-$" : "$") + balance.abs().toPlainString());
         }
-        row.add(description); // Col H
+row.add("'" + description);
         row.addAll(Collections.nCopies(5, "")); // Col I-M should be blank
         row.add(id); // Col N
         row.add("=SUM(C" + rowNum + ":G" + rowNum + ")"); // Col O
