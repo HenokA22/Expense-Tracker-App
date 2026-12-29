@@ -80,7 +80,7 @@ public class ExpenseTracker {
         // duplicates from being processed by the new transaction get calls.
         Set<String> transactionIds = new HashSet<>();
         int transactionIdColumnIndex = 12;
-        for (int i = Math.max(0, rows.size() - 200); i < rows.size(); i += 1) {
+        for (int i = 0; i < rows.size(); i += 1) {
             List<Object> row = rows.get(i);
             if (row.size() > transactionIdColumnIndex && !row.get(transactionIdColumnIndex).toString().isBlank()) {
                 String cellValue = row.get(transactionIdColumnIndex).toString();
