@@ -408,7 +408,7 @@ public class ExpenseTracker {
             // Record an interest payment for every 15th that comes before this transaction.
             // A month-based ID is used in column N to prevent a re-run from
             // writing the same month twice.
-            while (nextInterestDate.isBefore(nextTransactionDate)) {
+            while (!nextInterestDate.isAfter(nextTransactionDate)) {
                 // Take the form INTEREST-<YYYY>-<MM>
                 String interestId = "INTEREST-" + YearMonth.from(nextInterestDate);
 
